@@ -1,0 +1,1 @@
+{"name":"support-desk-bot","version":"1.0.0","private":true,"scripts":{"dev":"tsx watch src/index.ts","build":"tsc","start":"node dist/index.js"},"engines":{"node":">=20"},"dependencies":{"dotenv":"^16.4.7","grammy":"^1.35.0","pg":"^8.13.1"},"devDependencies":{"@types/node":"^22.10.2","@types/pg":"^8.11.10","tsx":"^4.19.2","typescript":"^5.7.2"}}
